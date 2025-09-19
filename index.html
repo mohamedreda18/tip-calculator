@@ -4,11 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="css/bootstrap-grid.min.css">
 </head>
-<body>
-    <div >
+<body class="d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-3 fw-b shadow " style="width: 600px;">
+        <h3 class="text-center">Tip Calculator</h3>
+        <p class="">Enter the bill amount and tip percentage to calculate the total.</p>
+        <div class="mb-3">
+            <label for="input" class="form-label">Bill amount:</label>
+            <input type="text" id="input" class="w-100 rounded-2">
+        </div>
+        <div class="mb-3">
+            <label for="input" class="form-label">Tip percentage:</label>
+            <input type="text" id="tip-amount" class="w-100 rounded-2">
+        </div>
+
+        <button class="btn btn-success " id="calc-btn">Calculate</button>
+
+        <span class="mt-3 fw-bold fs-3" id="display">Total: 120$</span>
 
     </div>
 
